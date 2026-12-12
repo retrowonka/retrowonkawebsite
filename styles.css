@@ -1261,6 +1261,10 @@ footer {
     transform: scale(0.25);
     
   }
+
+  .hero-gif {
+  scale: .01%;
+  }
   .nav-content {
     width: 100%;
     transform: scale(1);
